@@ -24,6 +24,10 @@ def detect_object(frame):
         names = f.read().rstrip('\n').split('\n')
 
     classes, confidences, boxes = net.detect(frame, confThreshold=0.1, nmsThreshold=0.4)
+    # Keep inference single-channel, but draw colored boxes on an RGB image.
+    if len(classes) and frame.ndim == 2:
+        frame = cv2.cvtColor(frame, cv2.COLOR_GRAY2RGB)
+
     # print("Cl:", classes)
     # print("Co:", confidences)
     # print("Clf:", classes.flatten())
