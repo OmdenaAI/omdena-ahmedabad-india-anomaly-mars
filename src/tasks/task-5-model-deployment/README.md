@@ -78,6 +78,12 @@ Streamlit is an open-source Python library that makes it easy to create and shar
   
 ![plot](./App-view.png)
 
+## Deployment contributions
+
+| Change | Verification |
+| --- | --- |
+| Preserve grayscale YOLO input and render detection boxes in green on dark images | Run `python -m unittest test_object_detection` from this folder with NumPy and OpenCV installed. The tests simulate detections and do not require model weights. |
+
 ## Contributors:
 
 -[Tanisha Banik](https://www.linkedin.com/in/tanisha-banik-04b511173/)
